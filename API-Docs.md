@@ -2,26 +2,23 @@
 
 ### Table of Contents
 
--   [Error](#error)
--   [Repo](#repo)
--   [RepoList](#repolist)
--   [SearchBox](#searchbox)
--   [App](#app)
--   [SearchResultsRepoList](#searchresultsrepolist)
--   [debounce](#debounce)
+-   [Components](#components)
+    -   [Repo](#repo)
+    -   [RepoList](#repolist)
+    -   [SearchBox](#searchbox)
+    -   [Error](#error)
+-   [Containers](#containers)
+    -   [App](#app)
+    -   [SearchResultsRepoList](#searchresultsrepolist)
+-   [Utilities](#utilities)
+    -   [debounce](#debounce)
 
-## Error
+## Components
 
-**Extends React.Component**
 
-A component for displaying errors
 
-**Parameters**
 
--   `props` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** the React component's props
-    -   `props.message` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** the error message to display
-
-## Repo
+### Repo
 
 **Extends Component**
 
@@ -37,7 +34,7 @@ A component for displaying the details of a GitHub repo
     -   `props.topics` **[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)&lt;[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)>** the topics this repo belongs to
     -   `props.homepage` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** a URL to the project's homepage
 
-## RepoList
+### RepoList
 
 **Extends Component**
 
@@ -48,7 +45,7 @@ Displays a list of repository objects
 -   `props` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** the React component's props
     -   `props.repos` **[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)** the repositories to display
 
-## SearchBox
+### SearchBox
 
 **Extends React.Component**
 
@@ -60,7 +57,23 @@ A controlled search input component
     -   `props.value` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** the field's current value
     -   `props.onChange` **[function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** handler to be called when the input's value changes
 
-## App
+### Error
+
+**Extends React.Component**
+
+A component for displaying errors
+
+**Parameters**
+
+-   `props` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** the React component's props
+    -   `props.message` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** the error message to display
+
+## Containers
+
+
+
+
+### App
 
 **Extends React.Component**
 
@@ -71,7 +84,7 @@ layout and maintaining application-wide state (in this case the search term).
 
 -   `props`  
 
-## SearchResultsRepoList
+### SearchResultsRepoList
 
 **Extends React.Component**
 
@@ -83,7 +96,12 @@ on its `searchTerm` prop.
 -   `props` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** the React component's props
     -   `props.searchTerm` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** the search term to display results for
 
-## debounce
+## Utilities
+
+
+
+
+### debounce
 
 Returns a function, that, as long as it continues to be invoked, will not
 be triggered. The function will be called after it stops being called for
