@@ -2,18 +2,18 @@
 
 ### Table of Contents
 
--   [Components](#components)
+-   [React Components](#react-components)
     -   [Repo](#repo)
     -   [RepoList](#repolist)
     -   [SearchBox](#searchbox)
     -   [Error](#error)
--   [Containers](#containers)
+-   [React Container Components](#react-container-components)
     -   [App](#app)
     -   [SearchResultsRepoList](#searchresultsrepolist)
 -   [Utilities](#utilities)
     -   [debounce](#debounce)
 
-## Components
+## React Components
 
 
 
@@ -68,7 +68,7 @@ A component for displaying errors
 -   `props` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** the React component's props
     -   `props.message` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** the error message to display
 
-## Containers
+## React Container Components
 
 
 
